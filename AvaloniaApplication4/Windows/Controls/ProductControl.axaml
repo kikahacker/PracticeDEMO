@@ -1,0 +1,39 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="150"
+             MaxHeight="150"
+             x:Class="AvaloniaApplication4.Windows.Controls.ProductControl">
+  <Grid ShowGridLines="True" x:Name="FullCard">
+    <Grid.ColumnDefinitions>
+      <ColumnDefinition Width="Auto"/>
+      <ColumnDefinition Width="*"/>
+      <ColumnDefinition Width="Auto"/>
+    </Grid.ColumnDefinitions>
+
+    <Border Grid.Column="0" BorderThickness="1" BorderBrush="Black" Margin="5">
+      <Image x:Name="imgPhoto" Width="125" Height="125" Stretch="Fill"/>
+    </Border>
+    <Border BorderBrush="Black" BorderThickness="1" Grid.Column="1" Margin="5">
+      <StackPanel Margin="10,5,5,5">
+        <TextBlock x:Name="txtName" FontWeight="Bold" FontSize="14" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+        <TextBlock x:Name="txtDescription" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+        <TextBlock x:Name="txtManufacturer" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+        <TextBlock x:Name="txtSuppier" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+        <StackPanel Orientation="Horizontal">
+
+          <TextBlock Text="Цена: " TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+          <TextBlock x:Name="txtPrice" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+          <TextBlock x:Name="txtnewPrice" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+        </StackPanel>
+        <TextBlock x:Name="txtUnit" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+        <TextBlock x:Name="txtQuantity" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+      </StackPanel>
+    </Border>
+
+    <Border BorderBrush="Black" BorderThickness="1" Grid.Column="2" Margin="5">
+      <TextBlock x:Name="txtDiscount" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="10,0,10,0" FontSize="32" FontWeight="Bold" Foreground="Red"/>
+    </Border>
+  </Grid>
+</UserControl>

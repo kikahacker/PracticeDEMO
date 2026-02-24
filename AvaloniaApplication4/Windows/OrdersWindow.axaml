@@ -1,0 +1,29 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:AvaloniaApplication4.Windows.Controls"
+        x:Class="AvaloniaApplication4.Windows.OrdersWindow"
+        Width="900" Height="650"
+        Title="Заказы">
+
+  <DockPanel LastChildFill="True" Margin="12">
+
+    <!-- Верхняя панель -->
+    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="8" Margin="0,0,0,10">
+      <Button x:Name="BackBtn" Content="Назад" Click="Back"/>
+      <Button x:Name="AddOrderBtn" Content="Добавить" Click="AddOrder"/>
+      <Button x:Name="EditOrderBtn" Content="Редактировать" Click="EditOrder"/>
+      <Button x:Name="DeleteOrderBtn" Content="Удалить" Click="DeleteOrder"/>
+    </StackPanel>
+
+    <!-- Список заказов -->
+    <ListBox x:Name="OrdersList" DoubleTapped="OpenByDoubleTap">
+      <ListBox.ItemTemplate>
+        <DataTemplate>
+          <!-- OrderControl сам подхватит Order из DataContext -->
+          <controls:OrderControl/>
+        </DataTemplate>
+      </ListBox.ItemTemplate>
+    </ListBox>
+
+  </DockPanel>
+</Window>

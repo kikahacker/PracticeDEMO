@@ -1,0 +1,57 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="AvaloniaApplication4.Windows.OrderEditWindow"
+        Width="520" Height="600"
+        Title="Создание заказа">
+  <ScrollViewer>
+    <StackPanel Margin="20" Spacing="10">
+      <TextBlock Text="Создание / редактирование заказа" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center" Margin="0 0 0 10"/>
+
+      <StackPanel>
+        <TextBlock Text="Артикул заказа:"/>
+        <TextBox x:Name="OrderNumberBox"/>
+      </StackPanel>
+
+      <StackPanel>
+        <TextBlock Text="Статус:"/>
+        <ComboBox x:Name="StatusBox"/>
+      </StackPanel>
+
+      <StackPanel>
+        <TextBlock Text="Адрес доставки:"/>
+        <ComboBox x:Name="AddressBox"/>
+      </StackPanel>
+
+      <StackPanel>
+        <TextBlock Text="Дата заказа:"/>
+        <DatePicker x:Name="OrderDatePicker"/>
+      </StackPanel>
+
+      <StackPanel>
+        <TextBlock Text="Дата доставки:"/>
+        <DatePicker x:Name="DeliveryDatePicker"/>
+      </StackPanel>
+
+      <Separator/>
+
+      <TextBlock Text="Товары в заказе" FontWeight="Bold"/>
+
+      <StackPanel Orientation="Horizontal" Spacing="8">
+        <ComboBox x:Name="ProductBox" Width="280"/>
+        <TextBox x:Name="QtyBox" Width="80" Watermark="Кол-во"/>
+        <Button Content="Добавить" Click="AddItem"/>
+      </StackPanel>
+
+      <ListBox x:Name="ItemsList" Height="160" />
+
+      <Button Content="Удалить выбранный товар" Click="RemoveItem"/>
+
+      <Separator/>
+
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="10" Margin="0 10 0 0">
+        <Button Content="Сохранить" Width="140" Click="Save"/>
+        <Button Content="Назад" Width="140" Click="Back"/>
+      </StackPanel>
+    </StackPanel>
+  </ScrollViewer>
+</Window>

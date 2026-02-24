@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|c:\\users\\timox\\source\\repos\\avaloniaapplication4\\avaloniaapplication4\\windows\\controls\\ordercontrol.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|solutionrelative:avaloniaapplication4\\windows\\controls\\ordercontrol.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|c:\\users\\timox\\source\\repos\\avaloniaapplication4\\avaloniaapplication4\\windows\\orderswindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|solutionrelative:avaloniaapplication4\\windows\\orderswindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|c:\\users\\timox\\source\\repos\\avaloniaapplication4\\avaloniaapplication4\\windows\\orderswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|solutionrelative:avaloniaapplication4\\windows\\orderswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|c:\\users\\timox\\source\\repos\\avaloniaapplication4\\avaloniaapplication4\\windows\\controls\\ordercontrol.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|solutionrelative:avaloniaapplication4\\windows\\controls\\ordercontrol.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|c:\\users\\timox\\source\\repos\\avaloniaapplication4\\avaloniaapplication4\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|solutionrelative:avaloniaapplication4\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|c:\\users\\timox\\source\\repos\\avaloniaapplication4\\avaloniaapplication4\\windows\\ordereditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|solutionrelative:avaloniaapplication4\\windows\\ordereditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|c:\\users\\timox\\source\\repos\\avaloniaapplication4\\avaloniaapplication4\\windows\\controls\\productsearchcontrol.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|solutionrelative:avaloniaapplication4\\windows\\controls\\productsearchcontrol.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|c:\\users\\timox\\source\\repos\\avaloniaapplication4\\avaloniaapplication4\\windows\\controls\\productsearchcontrol.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|solutionrelative:avaloniaapplication4\\windows\\controls\\productsearchcontrol.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|c:\\users\\timox\\source\\repos\\avaloniaapplication4\\avaloniaapplication4\\context\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|solutionrelative:avaloniaapplication4\\context\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|c:\\users\\timox\\source\\repos\\avaloniaapplication4\\avaloniaapplication4\\windows\\guestwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC306317-D8AB-4D6D-BCF1-43B32745A27D}|AvaloniaApplication4\\AvaloniaApplication4.csproj|solutionrelative:avaloniaapplication4\\windows\\guestwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderControl.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\Controls\\OrderControl.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaApplication4\\Windows\\Controls\\OrderControl.axaml.cs",
+              "ToolTip": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\Controls\\OrderControl.axaml.cs",
+              "RelativeToolTip": "AvaloniaApplication4\\Windows\\Controls\\OrderControl.axaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAYwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T00:22:59.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\OrdersWindow.axaml",
+              "RelativeDocumentMoniker": "AvaloniaApplication4\\Windows\\OrdersWindow.axaml",
+              "ToolTip": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\OrdersWindow.axaml",
+              "RelativeToolTip": "AvaloniaApplication4\\Windows\\OrdersWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-24T00:21:57.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdersWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\OrdersWindow.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaApplication4\\Windows\\OrdersWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\OrdersWindow.axaml.cs",
+              "RelativeToolTip": "AvaloniaApplication4\\Windows\\OrdersWindow.axaml.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAzwHYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T00:11:59.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderControl.axaml",
+              "DocumentMoniker": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\Controls\\OrderControl.axaml",
+              "RelativeDocumentMoniker": "AvaloniaApplication4\\Windows\\Controls\\OrderControl.axaml",
+              "ToolTip": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\Controls\\OrderControl.axaml",
+              "RelativeToolTip": "AvaloniaApplication4\\Windows\\Controls\\OrderControl.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-24T00:12:49.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderEditWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\OrderEditWindow.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaApplication4\\Windows\\OrderEditWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\OrderEditWindow.axaml.cs",
+              "RelativeToolTip": "AvaloniaApplication4\\Windows\\OrderEditWindow.axaml.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAYwBYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T00:07:02.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductSearchControl.axaml",
+              "DocumentMoniker": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\Controls\\ProductSearchControl.axaml",
+              "RelativeDocumentMoniker": "AvaloniaApplication4\\Windows\\Controls\\ProductSearchControl.axaml",
+              "ToolTip": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\Controls\\ProductSearchControl.axaml",
+              "RelativeToolTip": "AvaloniaApplication4\\Windows\\Controls\\ProductSearchControl.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-23T23:46:58.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductSearchControl.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\Controls\\ProductSearchControl.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaApplication4\\Windows\\Controls\\ProductSearchControl.axaml.cs",
+              "ToolTip": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\Controls\\ProductSearchControl.axaml.cs",
+              "RelativeToolTip": "AvaloniaApplication4\\Windows\\Controls\\ProductSearchControl.axaml.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAA7wDoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T23:43:01.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "AvaloniaApplication4\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Models\\Product.cs",
+              "RelativeToolTip": "AvaloniaApplication4\\Models\\Product.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:22:18.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Context\\Helper.cs",
+              "RelativeDocumentMoniker": "AvaloniaApplication4\\Context\\Helper.cs",
+              "ToolTip": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Context\\Helper.cs",
+              "RelativeToolTip": "AvaloniaApplication4\\Context\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T12:18:20.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GuestWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\GuestWindow.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaApplication4\\Windows\\GuestWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Timox\\source\\repos\\AvaloniaApplication4\\AvaloniaApplication4\\Windows\\GuestWindow.axaml.cs",
+              "RelativeToolTip": "AvaloniaApplication4\\Windows\\GuestWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T11:25:57.633Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

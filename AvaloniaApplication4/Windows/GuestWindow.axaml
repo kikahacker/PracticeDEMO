@@ -1,0 +1,17 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:AvaloniaApplication4.Windows.Controls"
+        x:Class="AvaloniaApplication4.Windows.GuestWindow"
+        Width="1000" Height="650"
+        Title="Гостевой режим">
+  <Grid RowDefinitions="Auto,*">
+    <StackPanel Orientation="Horizontal" Margin="10" Spacing="10">
+      <TextBlock Text="Товары (гостевой режим)" FontSize="20" FontWeight="Bold" VerticalAlignment="Center"/>
+      <Button Content="Назад к авторизации" Click="Back" HorizontalAlignment="Right"/>
+    </StackPanel>
+
+    <ListBox x:Name="productList" Grid.Row="1"
+             ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+             Margin="10"/>
+  </Grid>
+</Window>
